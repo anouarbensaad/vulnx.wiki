@@ -45,13 +45,21 @@ It is possible to specify the type of search example (version, themes, plugins, 
 
     vulnx -u "http://example.com --cms-info all
 
-### Subdomains & UP Informations Gathering
+### Subdomains & IP Informations Gathering
 
 Option: `--domain-info` or `-d`
 
 Scanning the subdomains & ips from of target.
 
     vulnx -u "http://example.com --domain-info
+
+### Website Informations Gathering
+
+Option: `--web-info` or `-w`
+
+infromations gathering from url, like org, country , cloudflare ipaddress & more ...
+
+    vulnx -u "http://example.com --web-info
 
 
 ### Searching dorks
