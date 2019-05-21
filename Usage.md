@@ -2,16 +2,16 @@
 
     usage: photon.py [options]
     
-    -u --url              url target to scan
-    -D --dorks            search webs with dorks
-    -o --output           specify output directory
-    -t --timeout          http requests timeout
-    -c --cms-info         search cms info[themes,plugins,user,version..]
-    -e --exploit          searching vulnerability & run exploits
-    -w --web-info         web informations gathering
-    -d --domain-info      subdomains informations gathering
-    -l, --dork-list       list names of dorks exploits
-    --threads             number of threads
+      -u --url              url target to scan
+      -D --dorks            search webs with dorks
+      -o --output           specify output directory
+      -t --timeout          http requests timeout
+      -c --cms-info         search cms info[themes,plugins,user,version..]
+      -e --exploit          searching vulnerability & run exploits
+      -w --web-info         web informations gathering
+      -d --domain-info      subdomains informations gathering
+      -l, --dork-list       list names of dorks exploits
+      --threads             number of threads
 
 ### Scan a single website
 
