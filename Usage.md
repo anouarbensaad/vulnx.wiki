@@ -1,6 +1,6 @@
 # Usage
 
-    usage: photon.py [options]
+    usage: vulnx [options]
     
       -u --url              url target to scan
       -D --dorks            search webs with dorks
@@ -83,7 +83,7 @@ Searching name exploits available.
 
 Option: `--threads` | Default: 1
 
-It is possible to make concurrent request to the target and -t option can be used to specify the number of concurrent requests to make.
-While threads can help to speed up crawling, they might also trigger security mechanisms. A high number of threads can also bring down small websites.
+While threads can help to speed up scanning, they might also trigger security mechanisms. A high number of threads can also bring down small websites.
+threads function is too fasting the scanning speed of number of threads
 
     vulnx -u "http://example.com" -t 4
