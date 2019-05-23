@@ -11,6 +11,7 @@
       -w --web-info         web informations gathering
       -d --domain-info      subdomains informations gathering
       -l, --dork-list       list names of dorks exploits
+      -n, --number-page     number page of search engine(Google)
       --threads             number of threads
 
 ### Scan a single website
