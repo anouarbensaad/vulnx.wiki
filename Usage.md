@@ -12,6 +12,7 @@
       -d --domain-info      subdomains informations gathering
       -l, --dork-list       list names of dorks exploits
       -n, --number-page     number page of search engine(Google)
+      -p, --ports           target ports scan.
       --threads             number of threads
 
 ### Scan a single website
@@ -88,3 +89,20 @@ While threads can help to speed up scanning, they might also trigger security me
 threads function is too fasting the scanning speed of number of threads
 
     vulnx -u "http://example.com" -t 4
+
+### Searching google dork number page.
+
+Option: `--number-page` or `-n`
+
+While searching in dorks, you can now custom the number of page of search in search Engine example **google** with argument numberpage.
+
+    vulnx -D exploitname -n 6
+
+
+### Scanning Open Ports.
+
+Option: `--ports` or `-p`
+
+Now in informations gathering you can get ports open from target with --ports argument
+
+    vulnx -u http://example.com --ports
