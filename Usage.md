@@ -14,6 +14,7 @@
       -n, --number-page     number page of search engine(Google)
       -p, --ports           target ports scan.
       --threads             number of threads
+      --dns                 dns informations gathering
 
 ### Scan a single website
 
@@ -106,3 +107,12 @@ Option: `--ports` or `-p`
 Now in informations gathering you can get ports open from target with --ports argument
 
     vulnx -u http://example.com --ports
+
+
+### DNS Informations Gathering.
+
+Option: `--dns`
+
+Now in informations gathering you can get dns-server & mx from dnsdumpster
+
+    vulnx -u http://example.com --dns
