@@ -18,6 +18,7 @@ Welcome to the vulnx wiki!
 - [Number of threads](https://github.com/anouarbensaad/vulnx/wiki/Usage#number-of-threads)
 - [Searching google dork number page](https://github.com/anouarbensaad/vulnx/wiki/Usage#searching-google-dork-number-page)
 - [Scanning Open Ports](https://github.com/anouarbensaad/vulnx/wiki/Usage#scanning-open-ports)
+- [DNS Informations Gathering](https://github.com/anouarbensaad/vulnx/wiki/Usage#dns-informations-gathering)
 
  ### Guidelines
 - [Reporting Bugs](https://github.com/anouarbensaad/vulnx/wiki/Guidelines#reporting-bugs)
