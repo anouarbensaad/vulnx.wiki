@@ -16,6 +16,8 @@ Welcome to the vulnx wiki!
 - [Searching dorks](https://github.com/anouarbensaad/vulnx/wiki/Usage#searching-dorks)
 - [Listing table of dorks](https://github.com/anouarbensaad/vulnx/wiki/Usage#listing-table-of-dorks)
 - [Number of threads](https://github.com/anouarbensaad/vulnx/wiki/Usage#number-of-threads)
+- [Searching google dork number page](https://github.com/anouarbensaad/vulnx/wiki/Usage#searching-google-dork-number-page)
+- [Scanning Open Ports](https://github.com/anouarbensaad/vulnx/wiki/Usage#scanning-open-ports)
 
  ### Guidelines
 - [Reporting Bugs](https://github.com/anouarbensaad/vulnx/wiki/Guidelines#reporting-bugs)
