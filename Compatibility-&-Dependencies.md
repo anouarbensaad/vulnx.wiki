@@ -16,3 +16,4 @@ Mac & Windows don't support ANSI escape sequences so the output won't be colored
 ## Dependencies
 
 - requests
+- bs4
