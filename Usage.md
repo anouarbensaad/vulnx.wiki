@@ -13,6 +13,7 @@
       -l, --dork-list       list names of dorks exploits
       -n, --number-page     number page of search engine(Google)
       -p, --ports           target ports scan.
+      -i, --input           specify input file of domains to scan
       --threads             number of threads
       --dns                 dns informations gathering
 
@@ -116,3 +117,17 @@ Option: `--dns`
 Now in informations gathering you can get dns-server & mx from dnsdumpster
 
     vulnx -u http://example.com --dns
+
+### Input file targets.
+
+Option: `--input`
+
+Now you can automate the scan with vulnx from text file you can choose targets & save as into a text file or you can automatic grabber targets from dorks.
+
+    vulnx -D Blaze -n 4 --output logs
+
+the file will be export in format date-dorks.txt,
+
+Filename : **2019-05-28-161752-Dorks.txt**
+
+    vulnx --input logs/Dorks/2019-05-28-161752-Dorks.txt
