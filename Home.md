@@ -19,7 +19,7 @@ Welcome to the vulnx wiki!
 - [Searching google dork number page](https://github.com/anouarbensaad/vulnx/wiki/Usage#searching-google-dork-number-page)
 - [Scanning Open Ports](https://github.com/anouarbensaad/vulnx/wiki/Usage#scanning-open-ports)
 - [DNS Informations Gathering](https://github.com/anouarbensaad/vulnx/wiki/Usage#dns-informations-gathering)
-
+- [Input file targets](https://github.com/anouarbensaad/vulnx/wiki/Usage#input-file-targets)
  ### Guidelines
 - [Reporting Bugs](https://github.com/anouarbensaad/vulnx/wiki/Guidelines#reporting-bugs)
 - [Pull Requests](https://github.com/anouarbensaad/vulnx/wiki/Guidelines#pull-requests)
