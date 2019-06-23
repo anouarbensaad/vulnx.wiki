@@ -23,3 +23,5 @@ Welcome to the vulnx wiki!
  ### Guidelines
 - [Reporting Bugs](https://github.com/anouarbensaad/vulnx/wiki/Guidelines#reporting-bugs)
 - [Pull Requests](https://github.com/anouarbensaad/vulnx/wiki/Guidelines#pull-requests)
+ ### Library
+- [Gathering Example](https://github.com/anouarbensaad/vulnx/wiki/Vulnx-Library#example)
