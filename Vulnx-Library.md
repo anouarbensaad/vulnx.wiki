@@ -1,15 +1,32 @@
 Vulnx is available as a library for both Python 2 & Python 3.
-
+## Examples
 To install vulnx as a library, you can simply do
 ```bash
 pip install vulnx --user
 ```
-## example
+##### _WebHosting Gathering Example_
 ```Python
-import photon
+import vulnx
 vulnx.webhosting_info('http://example.com')
 ```
 
+##### _PortScan Example_
+```Python
+import vulnx
+vulnx.portscan('http://example.com',22)
+```
+
+##### _DNS Dump Example_
+```Python
+import vulnx
+vulnx.dnsdumper('http://example.com')
+```
+##### _SubDomains Grabber Example_
+```Python
+import vulnx
+vulnx.domain_info('http://example.com')
+```
+## Type Of.
 To make the gathering as flexible as possible, following optional arguments are present
 
 |   Argument   |  Type | Default |
