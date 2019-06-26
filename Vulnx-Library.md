@@ -20,3 +20,4 @@ To make the gathering as flexible as possible, following optional arguments are 
 |   cms-info   |  str  |   None  |
 | number-pages |  int  |    1    |
 |   dork-list  |  str  |   None  |
+|   port-scan  |  int  |    22   |
